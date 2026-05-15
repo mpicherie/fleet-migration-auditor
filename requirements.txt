@@ -1,0 +1,6 @@
+# Requirements for fleet-migration-auditor
+# This is a simulation relying mostly on standard libraries.
+# Dependencies below are listed to demonstrate real-world usage scenarios.
+paramiko==3.4.0
+requests==2.31.0
+colorama==0.4.6

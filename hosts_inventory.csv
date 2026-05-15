@@ -1,0 +1,8 @@
+hostname,ip_address,role,environment
+workstation-001,192.168.1.101,developer,production
+workstation-002,192.168.1.102,designer,production
+workstation-003,192.168.1.103,manager,production
+workstation-004,192.168.1.104,developer,staging
+server-db-01,10.0.0.50,database,production
+server-web-01,10.0.0.51,web,production
+offline-node-01,192.168.100.99,legacy,deprecated
